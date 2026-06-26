@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Menu</title>
+<link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+<a href="homepagecafe.html">Home</a>
+<a href="menuofcafe.html">Menu</a>
+<a href="contactpage.html">Contact</a>
+
+<h1>Our Menu</h1>
+
+<ul>
+  <li>Coffee - Rs 50 <button onclick="orderItem('Coffee', 50)">Order</button></li>
+  <li>Tea - Rs 30 <button onclick="orderItem('Tea', 30)">Order</button></li>
+  <li>Sandwich - Rs 80 <button onclick="orderItem('Sandwich', 80)">Order</button></li>
+  <li>Burger - Rs 100 <button onclick="orderItem('Burger', 100)">Order</button></li>
+  <li>Pasta - Rs 120 <button onclick="orderItem('Pasta', 120)">Order</button></li>
+</ul>
+
+<h3>Your Order:</h3>
+<p id="orderList">No items yet</p>
+<p id="total">Total: Rs 0</p>
+
+<script>
+var total = 0;
+var orders = "";
+
+function orderItem(name, price) {
+  total = total + price;
+  orders = orders + name + " (Rs " + price + "), ";
+
+  document.getElementById("orderList").innerHTML = orders;
+  document.getElementById("total").innerHTML = "Total: Rs " + total;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fab488;
+  margin: 20px;
+}
+
+h1 {
+  color: brown;
+}
+
+a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: rgb(104, 104, 238);
+}
